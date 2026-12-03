@@ -1,0 +1,100 @@
+{
+  "cff-version": "1.2.0",
+  "message": "If you use this transcription dataset, cite this version and source copy.",
+  "type": "dataset",
+  "title": "信約錄（哈佛燕京圖書館 DRS 428481349，1894 年刊本）轉錄 / Xin yue lu: Transcription",
+  "version": "0.2.1",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "url": "https://doi.org/10.5281/zenodo.24782773",
+  "repository-code": "https://github.com/poplolioi11/xin-yue-lu-1894-drs-428481349",
+  "abstract": "Format derivative of the fixed 0.2.0 Harvard-Yenching transcription. Adds a reading view and reversible indexes for 14 source frames and 71 unchanged units. Original JSON, TXT, TEI and review evidence are retained.",
+  "keywords": [
+    "宗教史",
+    "History of Religion",
+    "漢語基督教文獻",
+    "Chinese Christian Literature",
+    "新教信條",
+    "Protestant Confessions",
+    "教會史",
+    "Church history",
+    "History of Christianity",
+    "基督教史",
+    "Missionary printing",
+    "傳教印刷",
+    "Protestantism",
+    "新教",
+    "Catechism",
+    "信仰問答",
+    "信約錄",
+    "Xin yue lu",
+    "富善",
+    "Chauncey Goodrich",
+    "京都美華書局",
+    "Jingdu Meihua Shuju",
+    "光緒二十年",
+    "1894 (Guangxu 20)",
+    "六信",
+    "six articles of faith",
+    "三約",
+    "three covenant vows",
+    "漢語新教信條",
+    "Chinese Protestant creeds",
+    "入會盟約",
+    "church membership covenant",
+    "牧師會眾問答",
+    "pastor–congregation responsory",
+    "教會儀式說明",
+    "liturgical rubrics",
+    "漢語基督教術語",
+    "Chinese Christian terminology",
+    "晚清基督新教",
+    "late Qing Protestantism",
+    "原句讀",
+    "original punctuation",
+    "古籍轉錄",
+    "historical text transcription",
+    "TEI XML",
+    "AI 校讀稿",
+    "AI-proofread draft",
+    "教理問答",
+    "Transcription of premodern Chinese texts"
+  ],
+  "references": [
+    {
+      "type": "book",
+      "title": "信約錄",
+      "authors": [
+        {
+          "family-names": "Goodrich",
+          "given-names": "Chauncey"
+        }
+      ],
+      "publisher": {
+        "name": "美華書局"
+      },
+      "year": 1894,
+      "url": "https://id.lib.harvard.edu/alma/990081336090203941/catalog",
+      "notes": "Harvard-Yenching Library DRS 428481349, RAREB TA 1978 8 34."
+    },
+    {
+      "type": "dataset",
+      "title": "信約錄(1894,DRS 428481349) / Xin yue lu: Transcription Dataset",
+      "version": "0.2.0",
+      "authors": [
+        {
+          "family-names": "Chu",
+          "given-names": "Chen-Yu",
+          "orcid": "https://orcid.org/0009-0003-9738-6914"
+        }
+      ],
+      "doi": "10.5281/zenodo.24393188"
+    }
+  ],
+  "doi": "10.5281/zenodo.24782773"
+}
