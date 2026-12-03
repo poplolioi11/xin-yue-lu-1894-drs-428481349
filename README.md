@@ -1,4 +1,4 @@
-# 信約錄（1894，DRS 428481349） / Xin yue lu: Transcription Dataset
+# 信約錄(哈佛燕京圖書館 DRS 428481349,1894 年刊本)轉錄 / Xin yue lu: Transcription
 
 《信約錄》由富善（Chauncey Goodrich，1836–1925）編寫，京都美華書局於光緒二十年（1894）刊行，共三對折葉。書中以「六信」列出六項信仰陳述，以「三約」載明立約承諾，並保留牧師與會眾問答及儀式說明，可供研究十九世紀漢語新教信條、入會盟約與術語。本資料集以哈佛燕京藏本 DRS 428481349 為底本，提供全冊 14 幅所據的 JSON、TXT、TEI 與覆核紀錄。本版為 AI 校讀稿，56 項比對中保留 8 項未解，另有一處刊記字形疑讀。人工全文二校待完成。
 
@@ -30,3 +30,13 @@ p010 的陰文「三」位於右起第三欄上方。兩份讀稿均列於頁首
 曲宸宇（Chu, Chen-Yu）。2026。信約錄（1894，DRS 428481349） / Xin yue lu: Transcription Dataset。v0.2.0。資料集。首次公開日 2026-11-20。 [固定發行](https://github.com/poplolioi11/xin-yue-lu-1894-drs-428481349/releases/tag/v0.2.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24393188) · [系列 DOI](https://doi.org/10.5281/zenodo.24393187)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.2.0 發行包。GitHub `main` 的引用檔與本頁另列已核的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.2.0 收錄 14 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.2.0 固定發行包](https://github.com/poplolioi11/xin-yue-lu-1894-drs-428481349/releases/tag/v0.2.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
